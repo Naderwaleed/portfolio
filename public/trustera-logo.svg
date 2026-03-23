@@ -1,0 +1,62 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="trusteraGradient" x1="292" y1="160" x2="760" y2="668" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5EA6FF"/>
+      <stop offset="0.5" stop-color="#A38CFF"/>
+      <stop offset="1" stop-color="#7DF9FF"/>
+    </linearGradient>
+    <linearGradient id="trusteraText" x1="272" y1="732" x2="770" y2="832" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6D5CFF"/>
+      <stop offset="0.5" stop-color="#C37BFF"/>
+      <stop offset="1" stop-color="#9EF9FF"/>
+    </linearGradient>
+    <filter id="glow" x="120" y="100" width="784" height="824" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="24" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1024" height="1024" rx="64" fill="#05060C"/>
+
+  <g opacity="0.85">
+    <path d="M320 236L420 184C446 170 475 163 504 163H690V357H611V248H506C489 248 472 252 457 260L360 310L320 236Z" fill="url(#trusteraGradient)"/>
+    <path d="M706 200L774 232V480C774 523 739 558 696 558H575V480H681C695 480 706 469 706 455V200Z" fill="url(#trusteraGradient)"/>
+    <path d="M280 562C314 471 389 405 484 383H594C500 404 432 463 398 548L280 562Z" fill="url(#trusteraGradient)"/>
+    <path d="M267 616H410L640 733L563 804L331 676C302 660 280 640 267 616Z" fill="url(#trusteraGradient)"/>
+    <path d="M562 650L636 724L534 828H483L410 760L562 650Z" fill="url(#trusteraGradient)"/>
+  </g>
+
+  <g filter="url(#glow)">
+    <path d="M438 480C474 442 524 420 577 420C642 420 700 454 733 507C700 560 642 594 577 594C524 594 474 572 438 534C402 572 352 594 299 594C234 594 176 560 143 507C176 454 234 420 299 420C352 420 402 442 438 480Z" stroke="#EAFBFF" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="577" cy="507" r="51" stroke="#EAFBFF" stroke-width="18"/>
+    <circle cx="596" cy="490" r="14" fill="#EAFBFF"/>
+  </g>
+
+  <g opacity="0.7" stroke="#F6DEC5" stroke-width="8" stroke-linecap="round">
+    <path d="M284 416H210"/>
+    <path d="M793 410H868"/>
+    <path d="M253 468H192"/>
+    <path d="M814 463H890"/>
+    <path d="M320 360H272"/>
+    <path d="M739 357H787"/>
+  </g>
+
+  <g opacity="0.38" fill="#F4F7FF" font-family="monospace" font-size="18">
+    <text x="462" y="326">0101</text>
+    <text x="470" y="352">1010</text>
+    <text x="462" y="378">0011</text>
+    <text x="470" y="404">1001</text>
+    <text x="462" y="430">0110</text>
+    <text x="470" y="456">1100</text>
+  </g>
+
+  <text x="234" y="770" fill="url(#trusteraText)" font-family="Arial, Helvetica, sans-serif" font-size="136" font-weight="700">
+    TrustEra
+  </text>
+  <text x="272" y="845" fill="url(#trusteraText)" font-family="Arial, Helvetica, sans-serif" font-size="58" letter-spacing="8">
+    DEEPFAKE DETECTION
+  </text>
+</svg>

@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#030014" />
+  <title>Nader Waleed | Space Cybersecurity Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cedarville+Cursive&family=Inter:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="starsCanvas" aria-hidden="true"></canvas>
+
+  <header class="navbar-shell">
+    <nav class="navbar">
+      <a href="#home" class="brand">
+        <img src="space-assets/logo.png" alt="Portfolio logo" />
+        <span>Nader Waleed</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navMenu">
+        Menu
+      </button>
+
+      <div class="nav-center" id="navMenu">
+        <div class="nav-pill">
+          <a href="#about" class="nav-link">About me</a>
+          <a href="#skills" class="nav-link">Skills</a>
+          <a href="#projects" class="nav-link">Projects</a>
+          <a href="#contact" class="nav-link">Contact</a>
+        </div>
+      </div>
+
+      <div class="nav-socials">
+        <a href="https://linkedin.com/in/nader-waleed" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+          <img src="space-assets/linkedin.svg" alt="" />
+        </a>
+        <a href="https://github.com/Naderwaleed" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+          <img src="space-assets/github.svg" alt="" />
+        </a>
+        <a href="https://tryhackme.com/p/naderwaleed" target="_blank" rel="noopener noreferrer" class="nav-social-text">
+          THM
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="page-shell">
+    <section id="home" class="hero-section">
+      <video class="hero-video" autoplay muted loop playsinline preload="auto">
+        <source src="space-assets/blackhole.webm" type="video/webm" />
+      </video>
+
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <div class="hero-badges">
+            <div class="Welcome-box reveal-top">
+              <span class="badge-dot"></span>
+              <h1 class="Welcome-text">Cybersecurity Specialist</h1>
+            </div>
+            <div class="Welcome-box reveal-top">
+              <span class="badge-dot"></span>
+              <h1 class="Welcome-text">SOC Analyst</h1>
+            </div>
+            <div class="Welcome-box reveal-top">
+              <span class="badge-dot"></span>
+              <h1 class="Welcome-text">Incident Response</h1>
+            </div>
+          </div>
+
+          <div class="hero-title reveal-left">
+            <span>
+              Turning
+              <span class="text-gradient"> Security Signals </span>
+              into
+              <span class="text-gradient"> Calm Defense </span>
+              one alert at a time
+            </span>
+          </div>
+
+          <div class="hero-list reveal-left">
+            <ul>
+              <li>Completed 270-hour cybersecurity training through DEPI.</li>
+              <li>Focused on monitoring, alert triage, threat detection, and forensic workflows.</li>
+              <li>Studying Artificial Intelligence with a Cybersecurity specialization at ERU.</li>
+              <li>Hands-on practice across SIEM labs, packet analysis, and incident investigation.</li>
+            </ul>
+          </div>
+
+          <a href="#about" class="button-primary reveal-left">Learn More!</a>
+        </div>
+
+        <div class="hero-visual reveal-right">
+          <img src="space-assets/mainIconsdark.svg" alt="Futuristic cyber icons" />
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about-section section">
+      <div class="section-title reveal-top">
+        About
+        <span class="text-gradient"> Me </span>
+      </div>
+
+      <div class="about-stack">
+        <div class="profile-frame reveal-left">
+          <img src="photo.png" alt="Portrait of Nader Waleed Mohamed" />
+        </div>
+
+        <div class="Welcome-box name-box reveal-right">
+          <h1 class="Welcome-text">Nader Waleed Mohamed</h1>
+        </div>
+
+        <div class="Welcome-box about-box reveal-bottom">
+          <h2 class="about-text">
+            I am a mission-driven cybersecurity specialist focused on blue-team operations, security monitoring,
+            incident response, digital forensics, and threat investigation. I work on turning noisy logs and alerts
+            into structured findings that teams can act on quickly and clearly.
+          </h2>
+        </div>
+
+        <div class="Welcome-box about-box reveal-bottom">
+          <h2 class="about-text">
+            My academic path in Artificial Intelligence and Cybersecurity, combined with hands-on labs and training,
+            helped me build practical workflows around SIEM analysis, suspicious activity review, packet inspection,
+            and defensive reporting.
+          </h2>
+        </div>
+      </div>
+
+      <div class="about-tagline cursive reveal-bottom">Shaping resilient defense with signal, structure, and response</div>
+
+      <div class="about-video-wrap" aria-hidden="true">
+        <video loop muted autoplay playsinline preload="auto" src="space-assets/encryption.webm"></video>
+      </div>
+    </section>
+
+    <section id="skills" class="skills-section section">
+      <div class="skills-heading">
+        <div class="section-title reveal-top">
+          My
+          <span class="text-gradient"> Skills </span>
+        </div>
+        <div class="cursive reveal-left">Detection, investigation, readiness, and technical depth</div>
+      </div>
+
+      <div class="skills-panels">
+        <article class="skill-panel reveal-left">
+          <span class="panel-title"><span class="text-gradient">Detection</span> Stack</span>
+          <div class="icon-grid">
+            <div class="skill-icon"><img src="space-assets/html.png" alt="HTML" /></div>
+            <div class="skill-icon"><img src="space-assets/css.png" alt="CSS" /></div>
+            <div class="skill-icon"><img src="space-assets/js.png" alt="JavaScript" /></div>
+            <div class="skill-icon"><img src="space-assets/react.png" alt="React" /></div>
+            <div class="skill-icon"><img src="space-assets/ts.png" alt="TypeScript" /></div>
+            <div class="skill-icon"><img src="space-assets/next.png" alt="Next.js" /></div>
+          </div>
+        </article>
+
+        <article class="skill-panel reveal-right">
+          <span class="panel-title"><span class="text-gradient">Platform</span> Knowledge</span>
+          <div class="icon-grid">
+            <div class="skill-icon"><img src="space-assets/django.svg" alt="Django" /></div>
+            <div class="skill-icon"><img src="space-assets/mysql.png" alt="MySQL" /></div>
+            <div class="skill-icon"><img src="space-assets/postger.png" alt="PostgreSQL" /></div>
+            <div class="skill-icon"><img src="space-assets/supabase.svg" alt="Supabase" /></div>
+            <div class="skill-icon"><img src="space-assets/Firebase.png" alt="Firebase" /></div>
+            <div class="skill-icon"><img src="space-assets/docker.webp" alt="Docker" /></div>
+          </div>
+        </article>
+
+        <article class="skill-panel reveal-left">
+          <span class="panel-title"><span class="text-gradient">Dev Tools</span> Workflow</span>
+          <div class="icon-grid">
+            <div class="skill-icon"><img src="space-assets/gitwhite.png" alt="GitHub" /></div>
+            <div class="skill-icon"><img src="space-assets/vercel.svg" alt="Vercel" /></div>
+            <div class="skill-icon"><img src="space-assets/figma.png" alt="Figma" /></div>
+            <div class="skill-icon"><img src="space-assets/railway.svg" alt="Railway" /></div>
+            <div class="skill-icon"><img src="space-assets/vs.svg" alt="VS Code" /></div>
+            <div class="skill-icon"><img src="space-assets/chatgpt.svg" alt="ChatGPT" /></div>
+          </div>
+        </article>
+
+        <article class="skill-panel reveal-right">
+          <span class="panel-title"><span class="text-gradient">Libraries</span> and Engines</span>
+          <div class="icon-grid">
+            <div class="skill-icon"><img src="space-assets/framer.png" alt="Framer Motion" /></div>
+            <div class="skill-icon"><img src="space-assets/icons.svg" alt="Icons" /></div>
+            <div class="skill-icon"><img src="space-assets/jwt.svg" alt="JWT" /></div>
+            <div class="skill-icon"><img src="space-assets/threejs.png" alt="Three.js" /></div>
+            <div class="skill-icon"><img src="space-assets/tailwind.png" alt="Tailwind CSS" /></div>
+            <div class="skill-icon"><img src="space-assets/mainIcons.svg" alt="Main icons" /></div>
+          </div>
+        </article>
+      </div>
+
+      <div class="skills-video-wrap" aria-hidden="true">
+        <video loop muted autoplay playsinline preload="auto" src="space-assets/cards-video.webm"></video>
+      </div>
+    </section>
+
+    <section id="projects" class="projects-section section">
+      <h1 class="projects-title reveal-top">My Projects</h1>
+
+      <div class="projects-row">
+        <article class="project-card reveal-bottom">
+          <img src="space-assets/SpaceWebsite.png" alt="TrustEra project preview" />
+          <div class="project-copy">
+            <h2>TrustEra Deepfake Detection</h2>
+            <p>AI-driven forensic workflow focused on media verification, integrity preservation, and evidence trust.</p>
+          </div>
+        </article>
+
+        <article class="project-card reveal-bottom">
+          <img src="space-assets/CardImage.png" alt="Network traffic analysis project preview" />
+          <div class="project-copy">
+            <h2>Network Traffic Analysis Lab</h2>
+            <p>Practical packet analysis and suspicious scanning review using structured defensive investigation steps.</p>
+          </div>
+        </article>
+
+        <article class="project-card reveal-bottom">
+          <img src="space-assets/NextWebsite.png" alt="SIEM log analysis project preview" />
+          <div class="project-copy">
+            <h2>SIEM Log Analysis Lab</h2>
+            <p>Alert triage and suspicious login investigation with focus on correlation, reporting, and response logic.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="contact-section section">
+      <div class="section-title reveal-top">
+        Contact
+        <span class="text-gradient"> Me </span>
+      </div>
+
+      <div class="contact-layout">
+        <article class="contact-panel reveal-left">
+          <h2>Direct Contact</h2>
+          <ul class="contact-list">
+            <li><span>Email</span><a href="mailto:naderwleed111@gmail.com">naderwleed111@gmail.com</a></li>
+            <li><span>Phone</span><a href="tel:+201287711694">+20 128 771 1694</a></li>
+            <li><span>LinkedIn</span><a href="https://linkedin.com/in/nader-waleed" target="_blank" rel="noopener noreferrer">linkedin.com/in/nader-waleed</a></li>
+            <li><span>GitHub</span><a href="https://github.com/Naderwaleed" target="_blank" rel="noopener noreferrer">github.com/Naderwaleed</a></li>
+            <li><span>TryHackMe</span><a href="https://tryhackme.com/p/naderwaleed" target="_blank" rel="noopener noreferrer">tryhackme.com/p/naderwaleed</a></li>
+            <li><span>Location</span><strong>Cairo, Egypt</strong></li>
+          </ul>
+        </article>
+
+        <form
+          class="contact-panel reveal-right"
+          id="contactForm"
+          action="https://formspree.io/f/mbdzajkn"
+          method="POST"
+        >
+          <h2>Send a Secure Message</h2>
+
+          <label>
+            <span>Name</span>
+            <input type="text" id="contactName" name="name" placeholder="Your full name" required />
+          </label>
+
+          <label>
+            <span>Email</span>
+            <input type="email" id="contactEmail" name="email" placeholder="you@example.com" required />
+          </label>
+
+          <label>
+            <span>Project Type</span>
+            <input type="text" id="contactProject" name="project" placeholder="SOC, IR, Forensics, Consulting" required />
+          </label>
+
+          <label>
+            <span>Message</span>
+            <textarea id="contactMessage" name="message" rows="5" placeholder="Describe your security needs..." required></textarea>
+          </label>
+
+          <div class="contact-actions">
+            <button type="submit" class="button-primary">Send Securely</button>
+            <button type="button" class="button-secondary" data-send="whatsapp">WhatsApp</button>
+          </div>
+
+          <p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-column">
+      <div class="footer-title">Quick Links</div>
+      <a href="#about">About me</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+    </div>
+
+    <div class="footer-column">
+      <div class="footer-title">Profiles</div>
+      <a href="https://linkedin.com/in/nader-waleed" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="https://github.com/Naderwaleed" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="https://tryhackme.com/p/naderwaleed" target="_blank" rel="noopener noreferrer">TryHackMe</a>
+    </div>
+
+    <div class="footer-column">
+      <div class="footer-title">Contact</div>
+      <span>naderwleed111@gmail.com</span>
+      <span>+20 128 771 1694</span>
+      <span>Cairo, Egypt</span>
+    </div>
+  </footer>
+
+  <div class="footer-note">Copyright <span id="year"></span> Nader Waleed. All rights reserved.</div>
+
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top">Top</button>
+
+  <script src="script.js"></script>
+</body>
+</html>

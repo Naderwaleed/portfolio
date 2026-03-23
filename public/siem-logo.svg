@@ -1,0 +1,73 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="siemBlue" x1="192" y1="168" x2="832" y2="808" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#89D7FF"/>
+      <stop offset="0.5" stop-color="#2B75FF"/>
+      <stop offset="1" stop-color="#7BFF7B"/>
+    </linearGradient>
+    <linearGradient id="siemGold" x1="330" y1="348" x2="544" y2="540" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFE56B"/>
+      <stop offset="1" stop-color="#FF9F1A"/>
+    </linearGradient>
+    <linearGradient id="siemSilver" x1="252" y1="690" x2="760" y2="852" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F4F8FF"/>
+      <stop offset="0.55" stop-color="#B9C9DF"/>
+      <stop offset="1" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <filter id="siemGlow" x="130" y="130" width="764" height="764" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="18" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1024" height="1024" rx="80" fill="#06122A"/>
+  <rect x="32" y="32" width="960" height="960" rx="64" fill="url(#siemBlue)" opacity="0.08"/>
+
+  <g opacity="0.45">
+    <path d="M186 440H822" stroke="#46FF8A" stroke-width="6" stroke-dasharray="10 18"/>
+    <path d="M186 500H822" stroke="#4FE3FF" stroke-width="4" stroke-dasharray="8 16"/>
+    <path d="M186 560H822" stroke="#B5FF4D" stroke-width="5" stroke-dasharray="12 20"/>
+  </g>
+
+  <g filter="url(#siemGlow)">
+    <path d="M268 278L506 198L744 278V504C744 634 646 744 506 800C366 744 268 634 268 504V278Z" fill="#10365F" stroke="#DDEBFF" stroke-width="18"/>
+    <path d="M314 314L506 250L698 314V494C698 595 624 674 506 724C388 674 314 595 314 494V314Z" fill="#071A35" stroke="#2F7BFF" stroke-width="8"/>
+    <rect x="348" y="404" width="202" height="134" rx="18" fill="url(#siemGold)" stroke="#FFEFC0" stroke-width="8"/>
+    <rect x="428" y="444" width="44" height="54" rx="18" fill="#081325"/>
+    <path d="M384 404V348C384 282 438 228 504 228V228C570 228 624 282 624 348V404" stroke="#F5F8FF" stroke-width="24" stroke-linecap="round"/>
+  </g>
+
+  <g filter="url(#siemGlow)">
+    <rect x="560" y="286" width="250" height="258" rx="22" fill="#0C1730" stroke="#84D6FF" stroke-width="10"/>
+    <rect x="560" y="286" width="250" height="36" rx="18" fill="#1B3864"/>
+    <circle cx="782" cy="304" r="6" fill="#A6D7FF"/>
+    <circle cx="758" cy="304" r="6" fill="#7DFFEF"/>
+    <path d="M602 368H760" stroke="#9AD8FF" stroke-width="4" opacity="0.35"/>
+    <path d="M602 404H742" stroke="#FF57C8" stroke-width="5" opacity="0.8"/>
+    <path d="M602 440H776" stroke="#9AD8FF" stroke-width="4" opacity="0.35"/>
+    <path d="M602 476H724" stroke="#FF6D6D" stroke-width="5" opacity="0.8"/>
+    <path d="M602 512H760" stroke="#9AD8FF" stroke-width="4" opacity="0.35"/>
+  </g>
+
+  <g filter="url(#siemGlow)">
+    <circle cx="640" cy="484" r="144" fill="#081325" stroke="#DDEBFF" stroke-width="10"/>
+    <circle cx="640" cy="484" r="124" fill="url(#siemBlue)" opacity="0.16"/>
+    <path d="M578 534L628 478L702 408" stroke="#FFD39D" stroke-width="16" stroke-linecap="round"/>
+    <circle cx="640" cy="484" r="102" stroke="#2B75FF" stroke-width="6" opacity="0.45"/>
+    <circle cx="640" cy="484" r="34" fill="#FF4E4E" stroke="#FFCE6A" stroke-width="10"/>
+    <path d="M640 448V496" stroke="#FFF8F0" stroke-width="18" stroke-linecap="round"/>
+    <circle cx="640" cy="532" r="10" fill="#FFF8F0"/>
+    <path d="M730 574L826 666" stroke="#D8E4FF" stroke-width="20" stroke-linecap="round"/>
+    <path d="M808 650L862 706L820 752L764 698L808 650Z" fill="#0A1630" stroke="#E1E7F8" stroke-width="8"/>
+  </g>
+
+  <text x="226" y="760" fill="url(#siemSilver)" font-family="Arial, Helvetica, sans-serif" font-size="134" font-weight="800">
+    SIEM LOG
+  </text>
+  <text x="320" y="846" fill="#C8FF41" font-family="Arial, Helvetica, sans-serif" font-size="74" font-weight="700" letter-spacing="8">
+    ANALYSIS LAB
+  </text>
+</svg>

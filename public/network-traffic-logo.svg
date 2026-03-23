@@ -1,0 +1,71 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="netBlue" x1="182" y1="130" x2="818" y2="760" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#CFF5FF"/>
+      <stop offset="0.4" stop-color="#4AAFFF"/>
+      <stop offset="1" stop-color="#4EFF80"/>
+    </linearGradient>
+    <linearGradient id="netSilver" x1="160" y1="704" x2="850" y2="852" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F4F6FB"/>
+      <stop offset="0.45" stop-color="#C1CCD7"/>
+      <stop offset="1" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <filter id="netGlow" x="110" y="110" width="804" height="804" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="16" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1024" height="1024" rx="80" fill="#0C1829"/>
+  <rect width="1024" height="1024" rx="80" fill="url(#netBlue)" opacity="0.08"/>
+
+  <g opacity="0.55">
+    <path d="M178 634H844" stroke="#46FF8A" stroke-width="4"/>
+    <path d="M178 634C228 634 228 602 280 602C332 602 332 664 386 664C438 664 438 574 490 574C542 574 542 662 596 662C648 662 648 586 700 586C752 586 752 634 844 634" stroke="url(#netBlue)" stroke-width="8" stroke-linecap="round"/>
+  </g>
+
+  <g filter="url(#netGlow)">
+    <circle cx="658" cy="410" r="168" fill="#0D1830" stroke="#DDEAFF" stroke-width="12"/>
+    <circle cx="658" cy="410" r="146" fill="url(#netBlue)" opacity="0.14"/>
+    <path d="M658 252C735 252 800 315 800 390C800 470 735 538 658 538C581 538 516 470 516 390C516 315 581 252 658 252Z" stroke="#4CB4FF" stroke-width="4" opacity="0.35"/>
+    <path d="M658 252V568" stroke="#7FD6FF" stroke-width="3" opacity="0.35"/>
+    <path d="M498 410H818" stroke="#7FD6FF" stroke-width="3" opacity="0.35"/>
+    <path d="M658 410L760 308" stroke="#8CFF3F" stroke-width="14" stroke-linecap="round"/>
+    <circle cx="658" cy="410" r="18" fill="#A6FF2E"/>
+    <circle cx="760" cy="308" r="12" fill="#A6FF2E"/>
+    <path d="M574 306C608 278 639 266 679 258" stroke="#78D8FF" stroke-width="4" opacity="0.35"/>
+    <path d="M554 352C590 326 629 316 692 308" stroke="#78D8FF" stroke-width="4" opacity="0.35"/>
+  </g>
+
+  <g filter="url(#netGlow)">
+    <circle cx="366" cy="390" r="164" fill="#0A1424" stroke="#DDEBFF" stroke-width="12"/>
+    <circle cx="366" cy="390" r="130" fill="#07111F" stroke="#4CB4FF" stroke-width="6"/>
+    <path d="M296 374C336 334 396 334 436 374" stroke="#6ED7FF" stroke-width="18" stroke-linecap="round"/>
+    <path d="M320 412C346 386 386 386 412 412" stroke="#6ED7FF" stroke-width="18" stroke-linecap="round"/>
+    <path d="M344 448C356 436 376 436 388 448" stroke="#6ED7FF" stroke-width="18" stroke-linecap="round"/>
+    <circle cx="366" cy="482" r="16" fill="#9CFF30"/>
+    <path d="M302 338V470" stroke="#37A7FF" stroke-width="3" opacity="0.25"/>
+    <path d="M344 322V462" stroke="#37A7FF" stroke-width="3" opacity="0.25"/>
+    <path d="M388 320V456" stroke="#37A7FF" stroke-width="3" opacity="0.25"/>
+    <path d="M430 338V452" stroke="#37A7FF" stroke-width="3" opacity="0.25"/>
+    <path d="M250 550L164 618" stroke="#DDEBFF" stroke-width="20" stroke-linecap="round"/>
+    <path d="M152 610L92 662L126 714L188 664L152 610Z" fill="#0A1528" stroke="#E6EDF9" stroke-width="8"/>
+  </g>
+
+  <g opacity="0.32" fill="#9BE8FF" font-family="monospace" font-size="24">
+    <text x="272" y="372">101 0111 0111</text>
+    <text x="258" y="410">11010 01110 01110</text>
+    <text x="272" y="448">0010111110101</text>
+    <text x="286" y="486">101110111010</text>
+  </g>
+
+  <text x="158" y="762" fill="url(#netSilver)" font-family="Arial, Helvetica, sans-serif" font-size="100" font-weight="800">
+    NETWORK TRAFFIC
+  </text>
+  <text x="292" y="846" fill="#B7F83C" font-family="Arial, Helvetica, sans-serif" font-size="72" font-weight="700" letter-spacing="8">
+    ANALYSIS LAB
+  </text>
+</svg>
